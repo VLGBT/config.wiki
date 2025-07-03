@@ -1,1 +1,1 @@
-Welcome to the config wiki!
+Добро пожаловать в wiki по настройкам конфигурации
